@@ -1,7 +1,4 @@
 import defaultTheme from 'tailwindcss/defaultTheme';
-import { createRequire } from 'module';
-
-const require = createRequire(import.meta.url);
 
 /** @type {import('tailwindcss').Config} */
 export default {
@@ -14,3 +11,10 @@ export default {
     ],
     theme: {
         extend: {
+            fontFamily: {
+                sans: ['Figtree', ...defaultTheme.fontFamily.sans],
+            },
+        },
+    },
+    plugins: [],
+};
